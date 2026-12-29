@@ -6,10 +6,10 @@ Web designer at Worldwide Business Research (WBR), building event and corporate 
 
 ### Featured
 
+- **[ProcureCon homepage rebrand](https://leo12534.github.io/wbr-procurecon-rebrand-2026/)**: brand homepage I rebranded for WBR, rebuilt in Bootstrap 5 ([code](https://github.com/leo12534/wbr-procurecon-rebrand-2026))
 - **[LogiPharma EU homepage rebrand](https://leo12534.github.io/wbr-logipharma-eu-rebrand-2026/)**: event homepage I rebranded for WBR, rebuilt in Bootstrap 5 ([code](https://github.com/leo12534/wbr-logipharma-eu-rebrand-2026))
 - **[wbr-eco-block-manager](https://github.com/leo12534/wbr-eco-block-manager)**: Chrome extension that splits a full HTML page into CMS content blocks and manages them
 - **[a-j-last-mile](https://github.com/leo12534/a-j-last-mile)**: live site for a moving company
-- **[picsum-url-builder](https://leo12534.github.io/picsum-url-builder/)**: placeholder-image URL builder
 
 ### Repo guide
 
